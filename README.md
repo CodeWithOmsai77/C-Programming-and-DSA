@@ -105,16 +105,9 @@ This repository targets beginner-to-early-intermediate C and introductory data s
 <div align="center">**Learn the concept · Write it yourself · Compile · Test · Improve**</div>
 
 
-## Compile and Run
+## Compilation Notes
 
-Compile a C source file with GCC from the repository root:
-
-```bash
-gcc -std=c11 -Wall -Wextra -Wpedantic path/to/program.c -o program
-./program
-```
-
-Use the path of the specific source file you want to run. Treat compiler warnings as issues to understand and resolve, not as messages to ignore.
+The examples above demonstrate compiling individual C files with GCC and standard warning options. Replace the source path and output filename for the exercise you are working on. For programs using multiple translation units, compile and link all required `.c` files together. Compiler success is not a substitute for checking runtime behavior.
 
 ## Practice and Validation Checklist
 
