@@ -100,6 +100,8 @@ The [Projects README](Projects/README.md) lists five manageable programs that co
 
 This repository targets beginner-to-early-intermediate C and introductory data structures. It is a practical learning portfolio, not an exhaustive advanced algorithms library.
 
+**Related practice:** [Microcontroller interfacing in C](https://github.com/CodeWithOmsai77/8051-LPC2148-Microcontroller-Practicals) applies low-level programming to embedded hardware, while [Python Programming](https://github.com/CodeWithOmsai77/Python-Programming) covers scripting and automation.
+
 ---
 
 <div align="center">**Learn the concept · Write it yourself · Compile · Test · Improve**</div>
